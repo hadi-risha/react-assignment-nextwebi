@@ -13,8 +13,7 @@ npm run build
 # Preview production build
 npm run preview
 
-Live Demo :-
-<!-- https://your-project-name.vercel.app -->
+Live Demo :- https://react-assignment-nextwebi.vercel.app
 
 
 Developed by Hadi Risha
